@@ -2,8 +2,7 @@
 
 <p align="center">
   <a href="https://haonan-ge.github.io">[Homepage]</a> /
-  <a href="https://scholar.google.com/citations?user=57W_dVcAAAAJ">[Google Scholar]</a> /
-  <a href="https://haonan-ge.github.io/assets/pdf/CV.pdf">[CV]</a>
+  <a href="https://scholar.google.com/citations?user=57W_dVcAAAAJ">[Google Scholar]</a> 
 </p>
 
 <p align="center">
